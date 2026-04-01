@@ -1,0 +1,47 @@
+/* Обнуляющие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background: #313131;
+    text-align: center;
+    padding: 24px 0;
+}
+
+main {
+    text-align: center;
+    background: #141415;
+}
+
+.title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 40px;
+    text-align: center;
+    color: #fff;
+    width: 549px;
+    margin: 0 auto;
+}
+
+.lenk a {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 15px;
+    text-align: right;
+    color: #51acff;
+}
+
+.main_number {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+    text-align: start;
+}
+.number_suptitle{
+    color: #ffffff;
+    font-weight: 700;
+    font-size: ;
+}
